@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موتورز | موقع السيارات الأول</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="#" class="logo">موتورز</a>
+      <ul class="nav-links">
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#cars">السيارات</a></li>
+        <li><a href="#brands">العلامات</a></li>
+        <li><a href="#contact">تواصل</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="القائمة">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <h1>سيارتك المثالية <span>تبدأ من هنا</span></h1>
+        <p>اكتشف تشكيلة واسعة من السيارات الجديدة والمستعملة بأفضل الأسعار</p>
+        <div class="hero-actions">
+          <a href="#cars" class="btn btn-primary">تصفح السيارات</a>
+          <a href="#contact" class="btn btn-outline">تواصل معنا</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>+5000</strong> سيارة</div>
+        <div class="stat"><strong>50+</strong> علامة تجارية</div>
+        <div class="stat"><strong>24/7</strong> دعم فني</div>
+      </div>
+    </section>
+
+    <section id="cars" class="section cars-section">
+      <h2 class="section-title">سيارات مميزة</h2>
+      <p class="section-subtitle">أحدث العروض وأفضل الأسعار</p>
+      <div class="cars-grid">
+        <article class="car-card" data-category="sedan">
+          <div class="car-image">
+            <span class="car-badge">جديد</span>
+            <div class="car-placeholder">سيدان</div>
+          </div>
+          <div class="car-info">
+            <h3>تويوتا كامري 2024</h3>
+            <p class="car-specs">٢٠٢٤ • أوتوماتيك • بنزين</p>
+            <p class="car-price">٤٥٠,٠٠٠ ج.م</p>
+            <a href="#" class="car-link">عرض التفاصيل ←</a>
+          </div>
+        </article>
+        <article class="car-card" data-category="suv">
+          <div class="car-image">
+            <span class="car-badge sale">عرض</span>
+            <div class="car-placeholder">SUV</div>
+          </div>
+          <div class="car-info">
+            <h3>نيسان إكس-ترايل 2024</h3>
+            <p class="car-specs">٢٠٢٤ • CVT • بنزين</p>
+            <p class="car-price">٧٥٠,٠٠٠ ج.م</p>
+            <a href="#" class="car-link">عرض التفاصيل ←</a>
+          </div>
+        </article>
+        <article class="car-card" data-category="sedan">
+          <div class="car-image">
+            <div class="car-placeholder">سيدان</div>
+          </div>
+          <div class="car-info">
+            <h3>هيونداي النترا 2024</h3>
+            <p class="car-specs">٢٠٢٤ • أوتوماتيك • بنزين</p>
+            <p class="car-price">٣٨٠,٠٠٠ ج.م</p>
+            <a href="#" class="car-link">عرض التفاصيل ←</a>
+          </div>
+        </article>
+        <article class="car-card" data-category="hatchback">
+          <div class="car-image">
+            <div class="car-placeholder">هاتشباك</div>
+          </div>
+          <div class="car-info">
+            <h3>شيفروليه أونيكس 2024</h3>
+            <p class="car-specs">٢٠٢٤ • أوتوماتيك • بنزين</p>
+            <p class="car-price">٣٢٠,٠٠٠ ج.م</p>
+            <a href="#" class="car-link">عرض التفاصيل ←</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="brands" class="section brands-section">
+      <h2 class="section-title">العلامات التجارية</h2>
+      <div class="brands-grid">
+        <div class="brand-item">تويوتا</div>
+        <div class="brand-item">نيسان</div>
+        <div class="brand-item">هيونداي</div>
+        <div class="brand-item">كيا</div>
+        <div class="brand-item">شيفروليه</div>
+        <div class="brand-item">مرسيدس</div>
+        <div class="brand-item">بي إم دبليو</div>
+        <div class="brand-item">فولكس فاجن</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <h2 class="section-title">تواصل معنا</h2>
+      <form class="contact-form">
+        <input type="text" placeholder="الاسم" required>
+        <input type="email" placeholder="البريد الإلكتروني" required>
+        <input type="tel" placeholder="رقم الهاتف">
+        <textarea placeholder="رسالتك..." rows="4"></textarea>
+        <button type="submit" class="btn btn-primary">إرسال</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p>© ٢٠٢٥ موتورز. كل الحقوق محفوظة.</p>
+      <div class="footer-links">
+        <a href="#">الخصوصية</a>
+        <a href="#">الشروط</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
